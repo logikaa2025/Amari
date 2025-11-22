@@ -1,0 +1,389 @@
+<html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amari - Care Cosmetics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=M+PLUS+Rounded+1c:wght@700&display=swap" rel="stylesheet">
+<style>
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+background-color: #f5edd5;
+line-height: 1.5;
+}
+
+/* Header Styles */
+header {
+background-color: #F6D8A1;
+padding: 24px 32px;
+}
+
+.header-container {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 16px;
+max-width: 100%;
+}
+
+.logo {
+flex-shrink: 0;
+}
+
+.logo img {
+width: 64px;
+height: 64px;
+border-radius: 15px;
+object-fit: cover;
+}
+
+nav {
+display: flex;
+gap: 8px;
+flex-wrap: nowrap;
+overflow-x: auto;
+}
+
+nav button {
+padding: 8px 12px;
+background-color: #B8724C;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+white-space: nowrap;
+font-size: 14px;
+font-weight: 500;
+transition: background-color 0.3s;
+}
+
+nav button:hover {
+background-color: #a0603a;
+}
+
+/* Hero Section */
+.hero {
+background-color: white;
+padding: 64px 32px;
+}
+
+.hero-container {
+max-width: 896px;
+margin: 0 auto;
+text-align: center;
+}
+
+.brand-title {
+color: #6b6b6b;
+margin-bottom: 32px;
+}
+
+.brand-name {
+display: block;
+font-size: 72px;
+font-family: 'Righteous', sans-serif;
+letter-spacing: 0.05em;
+}
+
+.brand-tagline {
+display: block;
+font-size: 36px;
+font-family: 'M PLUS Rounded 1c', sans-serif;
+font-weight: 700;
+letter-spacing: 0.05em;
+margin-top: -8px;
+}
+
+.hero-description {
+color: #333;
+line-height: 1.75;
+margin-bottom: 48px;
+max-width: 768px;
+margin-left: auto;
+margin-right: auto;
+}
+
+.hero-image {
+max-width: 448px;
+margin: 0 auto;
+}
+
+.hero-image img {
+width: 100%;
+height: auto;
+border-radius: 8px;
+}
+
+/* Advantages Section */
+.advantages {
+background-color: #B8724C;
+padding: 64px 32px;
+}
+
+.advantages-container {
+max-width: 1152px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 48px;
+align-items: center;
+}
+
+.advantages-image {
+display: flex;
+justify-content: center;
+}
+
+.advantages-image img {
+width: 100%;
+max-width: 384px;
+height: auto;
+border-radius: 8px;
+}
+
+.advantages-content {
+color: white;
+}
+
+.advantages-content h2 {
+font-size: 36px;
+margin-bottom: 32px;
+font-weight: 600;
+}
+
+.advantages-list {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 24px;
+}
+
+.advantages-list li {
+display: flex;
+align-items: flex-start;
+gap: 12px;
+}
+
+.check-icon {
+width: 24px;
+height: 24px;
+flex-shrink: 0;
+margin-top: 4px;
+}
+
+.advantages-list span {
+font-size: 18px;
+}
+
+/* Instagram Section */
+.instagram-section {
+background-color: white;
+padding: 64px 32px;
+}
+
+.instagram-container {
+max-width: 896px;
+margin: 0 auto;
+text-align: center;
+}
+
+.instagram-container h2 {
+color: #6b6b6b;
+font-size: 28px;
+margin-bottom: 16px;
+font-weight: 500;
+}
+
+.instagram-container p {
+color: #6b6b6b;
+font-size: 28px;
+margin-bottom: 32px;
+font-weight: 500;
+}
+
+.instagram-button {
+display: inline-flex;
+align-items: center;
+gap: 8px;
+padding: 12px 32px;
+background-color: #a67c5d;
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background-color 0.3s;
+}
+
+.instagram-button:hover {
+background-color: #8f6a4f;
+}
+
+.instagram-icon {
+width: 20px;
+height: 20px;
+}
+
+/* Footer */
+footer {
+background-color: #F6D8A1;
+padding: 32px;
+}
+
+.footer-container {
+max-width: 1280px;
+margin: 0 auto;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.footer-links {
+display: flex;
+gap: 32px;
+}
+
+.footer-links a {
+color: #a67c5d;
+text-decoration: none;
+}
+
+.footer-links a:hover {
+text-decoration: underline;
+}
+
+.footer-copyright,
+.footer-brand {
+color: #a67c5d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.brand-name {
+font-size: 48px;
+}
+
+.brand-tagline {
+font-size: 24px;
+}
+
+.advantages-container {
+grid-template-columns: 1fr;
+}
+
+.footer-container {
+flex-direction: column;
+gap: 16px;
+text-align: center;
+}
+
+nav {
+overflow-x: auto;
+}
+}
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+<div class="header-container">
+<div class="logo">
+<img src="https://learn.logikaschool.com/uploads/student/3448707/690f17f968f28.png">
+</div>
+<nav>
+<button>Головна</button>
+<button>Догляд за обличчям</button>
+<button>Креми</button>
+<button>Засоби гігієни</button>
+</nav>
+</div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<div class="hero-container">
+<h1 class="brand-title">
+<span class="brand-name">Amari</span>
+<span class="brand-tagline">care cosmetics</span>
+</h1>
+<p class="hero-description">
+Бренд доглядової косметики Amari – це гармонія турботи про вашу красу та навколишнє середовище. Ми віримо, що справжня турбота про себе неможлива без турботи про планету. Саме тому у виробництві ми застосовуємо лише безпечні для довкілля методи та натуральні компоненти, які приносять користь вашій шкірі й не завдають шкоди природі.
+</p>
+<div class="hero-image">
+<img src="https://learn.logikaschool.com/uploads/student/3448707/690f1cad2dae7.jpg">
+</div>
+</div>
+</section>
+
+<!-- Advantages Section -->
+<section class="advantages">
+<div class="advantages-container">
+<div class="advantages-image">
+<img src="https://learn.logikaschool.com/uploads/student/3448707/690f1e2f060e5.png">
+</div>
+<div class="advantages-content">
+<h2>Наші переваги</h2>
+<ul class="advantages-list">
+<li>
+<svg class="check-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+</svg>
+<span>По-перше, ми круті</span>
+</li>
+<li>
+<svg class="check-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+</svg>
+<span>По-друге, наша продукція дуже корисна</span>
+</li>
+<li>
+<svg class="check-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+</svg>
+<span>По-третє, ми не забруднюємо навколишнє середовище</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Instagram Section -->
+<section class="instagram-section">
+<div class="instagram-container">
+<h2>Нашу продукцію можна замовити в</h2>
+<p>Instagram</p>
+<a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="instagram-button">
+<svg class="instagram-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+<line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+</svg>
+Instagram
+</a>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="footer-container">
+<div class="footer-links">
+<a href="#">Відгуки</a>
+<a href="#">Адреса</a>
+</div>
+<div class="footer-copyright">
+© Logika 2025
+</div>
+<div class="footer-brand">
+Marichka
+</div>
+</div>
+</footer>
+</body>
+</html>
